@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255" role="img" aria-labelledby="title desc">
+  <title id="title">Abhay Pratap Singh Rajawat</title>
+  <desc id="desc">Full-Stack Developer. I build full-stack web and AI-assisted products.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#081426"/><stop offset="1" stop-color="#1b1339"/>
+    </linearGradient>
+    <linearGradient id="accent"><stop stop-color="#43d9ed"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#9ac6ee" opacity=".16"/></pattern>
+    <clipPath id="typing"><rect class="reveal" x="48" y="163" width="550" height="33"/></clipPath>
+  </defs>
+  <style>
+    .orb { transform-origin: 750px 120px; animation: orbit 12s linear infinite; }
+    .reveal { animation: type 3s steps(46,end) both; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes type { from { width: 0; } to { width: 550px; } }
+    @media (prefers-reduced-motion: reduce) { .orb, .reveal { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="898" height="253" rx="22" fill="url(#panel)" stroke="#56648d"/>
+  <rect x="2" y="2" width="896" height="251" rx="21" fill="url(#dots)"/>
+  <g fill="none" stroke="url(#accent)" opacity=".37"><circle cx="750" cy="120" r="72"/><circle cx="750" cy="120" r="94" stroke-dasharray="4 7"/><path d="M726 108l-15 12 15 12m48-24 15 12-15 12m-15-29-18 34" stroke-width="3" stroke-linecap="round"/></g>
+  <g class="orb"><circle cx="822" cy="120" r="6" fill="#43d9ed"/><circle cx="656" cy="120" r="4" fill="#a78bfa"/></g>
+  <rect x="48" y="41" width="60" height="4" rx="2" fill="url(#accent)"/>
+  <text x="48" y="108" fill="#f4f7fe" font-family="system-ui, sans-serif" font-size="44" font-weight="750">Abhay Pratap Singh Rajawat</text>
+  <text x="48" y="147" fill="#75def2" font-family="system-ui, sans-serif" font-size="25" font-weight="600">Full-Stack Developer</text>
+  <text x="48" y="187" fill="#c9c9eb" font-family="monospace" font-size="19" clip-path="url(#typing)">I build full-stack web and AI-assisted products.</text>
+</svg>
