@@ -67,9 +67,9 @@ Worked on React interfaces, Express REST APIs, and MongoDB queries and indexing.
 
 ## GitHub activity
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=abhayhirapura&amp;show_icons=true&amp;bg_color=0e1930&amp;title_color=67e8f9&amp;text_color=e2e8f0&amp;icon_color=a78bfa&amp;border_color=58628a" alt="GitHub statistics for abhayhirapura" width="53%"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhayhirapura&amp;layout=compact&amp;hide=svg&amp;bg_color=0e1930&amp;title_color=67e8f9&amp;text_color=e2e8f0&amp;icon_color=a78bfa&amp;border_color=58628a" alt="Most-used languages across public repositories by code size" width="43%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhayhirapura/abhayhirapura/profile-art/stats.svg" alt="GitHub statistics for abhayhirapura" width="48%"> <img src="https://raw.githubusercontent.com/abhayhirapura/abhayhirapura/profile-art/languages.svg" alt="Most-used languages across public repositories by code size" width="48%"></p>
 <p align="center"><img src="https://streak-stats.demolab.com/?user=abhayhirapura&amp;background=0E1930&amp;border=58628A&amp;ring=A78BFA&amp;fire=67E8F9&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;currStreakLabel=67E8F9&amp;sideLabels=E2E8F0&amp;dates=AEBBD7" alt="GitHub contribution totals and current and longest streaks" width="590"></p>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=abhayhirapura&amp;bg_color=0e1930&amp;color=e2e8f0&amp;line=a78bfa&amp;point=67e8f9&amp;area=true&amp;border_color=58628a&amp;custom_title=Public%20GitHub%20activity" alt="Public GitHub contribution activity graph" width="900"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhayhirapura/abhayhirapura/profile-art/activity.svg" alt="Public GitHub contribution activity graph" width="900"></p>
 
 <details>
 <summary>Contribution snake and GitHub achievements</summary>
